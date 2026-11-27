@@ -59,11 +59,11 @@ My name is Vlad.
 
 ### Pet-projects
 
-<a href="https://github.com/vmedvedevpro/tech-pulse#gh-dark-mode-only">
-        <img src="https://github-readme-stats-gray-three.vercel.app/api/pin/?username=vmedvedevpro&repo=tech-pulse&theme=github_dark#gh-dark-mode-only" alt="TechPulse Repo">
+<a href="https://github.com/vmedvedevpro/Protocol#gh-dark-mode-only">
+        <img src="https://github-readme-stats-gray-three.vercel.app/api/pin/?username=vmedvedevpro&repo=Protocol&theme=github_dark#gh-dark-mode-only" alt="Protocol Repo">
     </a>
-    <a href="https://github.com/vmedvedevpro/tech-pulse#gh-light-mode-only">
-        <img src="https://github-readme-stats-gray-three.vercel.app/api/pin/?username=vmedvedevpro&repo=tech-pulse&theme=vue#gh-light-mode-only" alt="TechPulse Repo">
+    <a href="https://github.com/vmedvedevpro/Protocol#gh-light-mode-only">
+        <img src="https://github-readme-stats-gray-three.vercel.app/api/pin/?username=vmedvedevpro&repo=Protocol&theme=vue#gh-light-mode-only" alt="Protocol Repo">
     </a>
 
 ### Test Assignments
